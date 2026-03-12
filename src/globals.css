@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --navy: #1a2d5a;
+  --navy-dark: #111e3c;
+  --blue: #2b7de9;
+  --blue-light: #4fc3f7;
+  --bg: #f8faff;
+  --border: #e2e8f5;
+  --text: #1a2d5a;
+  --text-secondary: #4a5e8a;
+  --text-muted: #8a9bbf;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+}
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: var(--text-muted); }
+
+::selection { background: rgba(43,125,233,0.15); color: var(--navy); }
+
+@layer base { * { @apply border-[#e2e8f5]; } }
